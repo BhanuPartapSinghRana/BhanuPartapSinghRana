@@ -16,7 +16,6 @@
 }
 * { box-sizing: border-box }
 body,h1,h2,h3,p,ul { margin: 0 }
-body { background: radial-gradient(ellipse 75% 550px at 12% 0, #08212a66, transparent) }
 a { color: inherit; text-decoration: none }
 ul { list-style: none; padding: 0 }
 p { color: var(--body) }
@@ -27,37 +26,39 @@ svg { width: 1.15em; height: 1.15em; stroke: currentColor; stroke-width: 1.9; fi
 .skip { position: fixed; z-index: 10; left: 1rem; top: -8rem; padding: .8rem; background: var(--bg) }
 .skip:focus { top: 1rem }
 .wrap { width: min(1120px, 88%); margin-inline: auto }
-header { position: sticky; top: 0; z-index: 5; background: #040a12ed; border-bottom: 1px solid #192633; backdrop-filter: blur(18px) }
+header { position: sticky; top: 0; z-index: 5; background: #090d12ed; border-bottom: 1px solid #20252b; backdrop-filter: blur(18px) }
 .bar, nav, .actions, .links, footer .wrap, dialog form, dialog p { display: flex; align-items: center; justify-content: space-between }
 .bar { min-height: 75px; gap: 2rem }
 .brand,.contact,.actions a,.links a,.links span,dialog a { display: inline-flex; align-items: center; gap: .55rem; font-weight: 600 }
 .brand { font-size: 1.18rem; font-weight: 750; letter-spacing: .035em }
 nav { gap: clamp(1.2rem,3vw,2.6rem); font-size: .94rem; color: var(--body); font-weight: 500 }
-.contact { color: var(--aqua); font-size: .95rem }
+.contact { color: #ebeeef; font-size: .95rem }
+.brand img { filter: grayscale(1) }
 nav a:hover, .more a:hover, footer a:hover, summary:hover { color: var(--aqua) }
 .contact:hover, .links a:hover, dialog a:hover { text-decoration: underline; text-underline-offset: .32em }
 
 /* Introduction */
-.hero { position: relative; isolation: isolate; padding-block: clamp(3.2rem,5.5vw,4.75rem) clamp(3.6rem,6vw,5.3rem) }
-.intro { width: 53% }
+.hero { position: relative; isolation: isolate; padding-block: clamp(3rem,5vw,4.6rem) clamp(5rem,7.5vw,7rem); background: #090d12 }
 .art {
-  position: absolute; z-index: -1; right: -6%; top: 50%; transform: translateY(-50%);
-  width: 61%; height: auto; mix-blend-mode: screen;
-  mask-image: linear-gradient(90deg,transparent,black 17%,black 83%,transparent),linear-gradient(transparent,black 3%,black 92%,transparent);
-  mask-composite: intersect;
+  position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%;
+  object-fit: cover; object-position: 59% 30%;
 }
-.eyebrow, .category, .block h2 span, .credentials span { font: 500 .78rem/1.5 var(--mono); text-transform: uppercase; letter-spacing: .075em; color: var(--aqua) }
-.eyebrow { display: flex; align-items: center; gap: .9rem }
-.eyebrow::before { content: ""; width: 34px; height: 2px; background: currentColor }
-h1 { font-size: clamp(3.25rem,6.5vw,5.85rem); line-height: 1.02; font-weight: 700; letter-spacing: -.058em; margin: 1rem 0 1.45rem -.045em }
-h1 span, footer span { color: var(--aqua) }
-.lead { font-size: clamp(1.05rem,1.42vw,1.22rem); max-width: 46ch; line-height: 1.62; text-wrap: pretty }
+.hero::before {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background: linear-gradient(0deg, var(--bg), transparent 30%),
+              linear-gradient(90deg, #070c12e6 0%, #070c12b8 32%, transparent 68%);
+}
+.category, .block h2 span, .credentials span { font: 500 .78rem/1.5 var(--mono); text-transform: uppercase; letter-spacing: .075em; color: var(--aqua) }
+.eyebrow { font: 500 .81rem/1.5 Arial, sans-serif; letter-spacing: .145em; color: #e0e5e8; text-transform: uppercase }
+h1 { font: 400 clamp(4rem,7.3vw,6.9rem)/.98 Garamond, "Times New Roman", serif; letter-spacing: -.035em; margin: 0 0 1.6rem -.04em; color: #f6f5ef }
+footer span { color: var(--aqua) }
+.lead { font-size: clamp(1rem,1.31vw,1.125rem); max-width: min(45vw,46ch); margin-top: 1.25rem; color: #c4cbd2; line-height: 1.62; text-wrap: pretty }
 .actions { gap: .9rem; justify-content: flex-start; flex-wrap: wrap }
 .intro .actions { margin-top: 1.85rem }
-.button { font-size: .97rem; padding: .8rem 1.26rem; border-radius: 9px; border: 1px solid #314052; background: #0b1420 }
-.button:hover { border-color: var(--aqua) }
-.button.primary { background: var(--aqua); border-color: var(--aqua); color: #032126; gap: 1rem }
-.button.primary:hover { background: #93fff1 }
+.button { font-size: .95rem; padding: .74rem 1.22rem; border-radius: 5px; border: 1px solid #59616a; background: #090d1266 }
+.button:hover { border-color: #fff }
+.button.primary { background: #f0f0ec; border-color: #f0f0ec; color: #0c1116; gap: 1rem }
+.button.primary:hover { background: #fff }
 
 /* Featured work */
 .block { padding-bottom: clamp(3.3rem,5vw,4.6rem) }
@@ -121,7 +122,6 @@ dialog a { color: var(--aqua) }
 
 @media (max-width: 1000px) {
   .wrap { width: 91% }
-  .art { right: -4% }
   .grid, .security-grid { gap: .8rem }
   .project { padding: 1.1rem }
   .category { font-size: .67rem }
@@ -149,15 +149,14 @@ dialog a { color: var(--aqua) }
   .brand img { width: 31px; height: 31px }
   nav { width: 100%; order: 1; padding-block: .85rem; font-size: .88rem }
   .contact { font-size: .88rem }
-  .hero { display: flex; flex-direction: column; padding-block: 2.7rem 2rem }
-  .intro { width: 100% }
-  .hero .eyebrow { font-size: clamp(.61rem,2.75vw,.76rem); gap: .65rem }
-  .eyebrow::before { width: 1.4rem }
-  h1 { font-size: clamp(2.52rem,12vw,4.5rem); margin-block: .85rem 1.15rem }
-  .lead { font-size: 1.02rem }
+  .hero { padding-block: 2.7rem min(51vw,17rem) }
+  .hero .eyebrow { font-size: clamp(.61rem,2.72vw,.78rem); letter-spacing: .115em }
+  h1 { font-size: clamp(3.1rem,14vw,5rem); margin-bottom: 1.25rem }
+  .lead { font-size: 1rem; max-width: 43ch; margin-top: 1rem }
   .intro .actions { margin-top: 1.35rem; gap: .65rem }
   .button { font-size: .91rem; padding: .72rem .95rem }
-  .art { position: static; width: min(105%,430px); align-self: center; transform: none; margin-top: 1.35rem }
+  .art { top: auto; height: min(60vw,20rem); object-position: 75% center; mask-image: linear-gradient(transparent,black 25%) }
+  .hero::before { background: linear-gradient(0deg,var(--bg),transparent min(18vw,6rem)) }
   .security-grid, .more { grid-template-columns: 1fr }
   .credentials li { grid-template-columns: 1fr auto auto; gap: .55rem .85rem; padding-block: 1.2rem }
   .credentials strong { grid-column: 1/-1; grid-row: 2; font-size: 1.06rem }
@@ -186,6 +185,4 @@ dialog a { color: var(--aqua) }
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth }
   a,button,summary { transition: background-color .15s, color .15s, border-color .15s }
-  .art { animation: reveal .55s ease-out }
-  @keyframes reveal { from { opacity: 0 } }
 }

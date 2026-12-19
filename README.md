@@ -1,8 +1,8 @@
 <p align="center">
 <a href="https://bhanupartapsinghrana.github.io/BhanuPartapSinghRana/">
   <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/BhanuPartapSinghRana/BhanuPartapSinghRana/main/docs/assets/profile-mobile.png">
-    <img width="100%" src="docs/assets/profile.png" alt="Bhanu Partap Singh Rana — Cybersecurity and cloud engineering. Network defense, Linux, AWS and Azure.">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/BhanuPartapSinghRana/BhanuPartapSinghRana/main/docs/assets/masthead-mobile.jpg">
+    <img width="100%" src="docs/assets/masthead.jpg" alt="Bhanu Partap Singh Rana — Cybersecurity and cloud engineering">
   </picture>
 </a>
 </p>
