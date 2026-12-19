@@ -50,6 +50,17 @@ I’m **Bhanu**, a cybersecurity engineer from India. I use Python and Linux to 
 - **[SecureSuiteX](https://github.com/BhanuPartapSinghRana/SecureSuiteX)** brings assessment results, live scan progress and AI-assisted reports into one Next.js dashboard backed by FastAPI.
 - **[DigiSuraksha internship](https://github.com/BhanuPartapSinghRana/Cybersecurity_Internship_Digisuraksha)** collects my cybersecurity coursework and practical exercises.
 
+## MLOps
+
+**[ModelFlow](https://github.com/BhanuPartapSinghRana/ModelFlow-End-to-End-MLOps-Pipeline) · End-to-end machine learning pipeline**
+
+I built ModelFlow so you can trace each prediction back to its training run. The FastAPI endpoint returns the MLflow run ID alongside the prediction.
+
+- **Training** · DVC runs data preparation, training and evaluation. MLflow tracks three Random Forest configurations, and the pipeline selects the one with the best validation F1 score.
+- **Monitoring** · A separate drift check compares incoming data with the training data and reports which features have changed.
+
+[Architecture](https://github.com/BhanuPartapSinghRana/ModelFlow-End-to-End-MLOps-Pipeline#architecture) · [Experiment results](https://github.com/BhanuPartapSinghRana/ModelFlow-End-to-End-MLOps-Pipeline#results) · [Prediction API](https://github.com/BhanuPartapSinghRana/ModelFlow-End-to-End-MLOps-Pipeline#prediction-api)
+
 ## Certifications
 
 | Credential | Issuer | Year |
@@ -62,7 +73,6 @@ I’m **Bhanu**, a cybersecurity engineer from India. I use Python and Linux to 
 <details>
 <summary><b>More projects and technical skills</b></summary>
 
-- **[ModelFlow](https://github.com/BhanuPartapSinghRana/ModelFlow-End-to-End-MLOps-Pipeline)** tracks model experiments with MLflow, versions data with DVC and serves predictions through FastAPI.
 - **Security labs** · [Keylogger research](https://github.com/BhanuPartapSinghRana/Keylogger) · [DigiSuraksha USB project](https://github.com/BhanuPartapSinghRana/Digisuraksha_USB-KeyLogger)
 - **Java** · [ATM interface](https://github.com/BhanuPartapSinghRana/CodSoft_ATM-INTERFACE)
 
