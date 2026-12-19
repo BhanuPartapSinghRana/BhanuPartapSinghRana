@@ -27,18 +27,19 @@ I’m **Bhanu**, a cybersecurity engineer from India. I use Python and Linux to 
     </td>
   </tr>
   <tr>
+    <td align="center" width="16%"><img src="docs/assets/deploy.svg" width="104" alt=""></td>
+    <td>
+      <strong><a href="https://github.com/BhanuPartapSinghRana/CloudDeploy">CloudDeploy</a> · Kubernetes delivery</strong><br>
+      GitHub Actions tests Helm rollouts and rollbacks on a temporary Kubernetes cluster. A FastAPI dashboard tracks releases, with optional deployment to Amazon EKS.<br>
+      <a href="https://github.com/BhanuPartapSinghRana/CloudDeploy/blob/main/docs/DEMO.md">Demo guide</a> · <a href="https://github.com/BhanuPartapSinghRana/CloudDeploy/blob/main/docs/dashboard.png">Dashboard</a>
+    </td>
+  </tr>
+  <tr>
     <td align="center" width="16%"><img src="docs/assets/pulse.svg" width="104" alt=""></td>
     <td>
       <strong><a href="https://github.com/BhanuPartapSinghRana/CloudPulse">CloudPulse</a> · Monitoring and FinOps</strong><br>
       A read-only dashboard compares AWS and Azure spending, flags idle resources and shows the usage behind each savings estimate.<br>
       <a href="https://github.com/BhanuPartapSinghRana/CloudPulse/blob/main/docs/walkthrough.md">Walkthrough</a> · <a href="https://github.com/BhanuPartapSinghRana/CloudPulse/blob/main/docs/screenshots/overview.png">Dashboard</a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="16%"><img src="docs/assets/deploy.svg" width="104" alt=""></td>
-    <td>
-      <strong>CloudDeploy · Kubernetes delivery</strong> &nbsp; <code>Private</code><br>
-      A FastAPI dashboard tracks releases as GitHub Actions deploys Docker containers to Kubernetes on Amazon EKS.
     </td>
   </tr>
 </table>

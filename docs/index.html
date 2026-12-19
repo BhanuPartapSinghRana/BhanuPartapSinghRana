@@ -18,7 +18,6 @@
   <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
     <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
     <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v18M4 13l8 8 8-8"/></symbol>
-    <symbol id="lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="12" rx="2"/><path d="M7 10V7a5 5 0 0 1 10 0v3m-5 5v2"/></symbol>
     <symbol id="screen" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="15" rx="2"/><path d="M12 18v3m-4 0h8"/></symbol>
     <symbol id="shield" viewBox="0 0 24 24"><path d="M12 2 3.5 5.5v5.7c0 5 4 8.4 8.5 10.8 4.5-2.4 8.5-5.8 8.5-10.8V5.5ZM8 12l3 3 5-6"/></symbol>
     <symbol id="flow" viewBox="0 0 24 24"><path d="M1 12h5l4-10 4 20 4-10h5"/></symbol>
@@ -67,6 +66,19 @@
             <a href="assets/cloudscale.png" data-preview="CloudScale" aria-label="Preview the CloudScale dashboard"><svg aria-hidden="true"><use href="#screen"/></svg> Dashboard</a>
           </div>
         </article>
+        <article class="project deploy">
+          <div class="project-head">
+            <img src="assets/deploy.svg" width="88" height="88" alt="">
+            <span class="category">Release automation</span>
+          </div>
+          <h3>CloudDeploy</h3>
+          <p>GitHub Actions tests Helm rollouts and rollbacks on a temporary Kubernetes cluster. The pipeline can also deploy to Amazon EKS.</p>
+          <ul class="tags"><li>Docker</li><li>GitHub Actions</li><li>Amazon EKS</li></ul>
+          <div class="links">
+            <a href="https://github.com/BhanuPartapSinghRana/CloudDeploy" aria-label="CloudDeploy on GitHub">GitHub <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a href="assets/clouddeploy.png" data-preview="CloudDeploy" aria-label="Preview the CloudDeploy dashboard"><svg aria-hidden="true"><use href="#screen"/></svg> Dashboard</a>
+          </div>
+        </article>
         <article class="project pulse">
           <div class="project-head">
             <img src="assets/pulse.svg" width="88" height="88" alt="">
@@ -79,16 +91,6 @@
             <a href="https://github.com/BhanuPartapSinghRana/CloudPulse" aria-label="CloudPulse on GitHub">GitHub <svg aria-hidden="true"><use href="#arrow"/></svg></a>
             <a href="assets/cloudpulse.png" data-preview="CloudPulse" aria-label="Preview the CloudPulse dashboard"><svg aria-hidden="true"><use href="#screen"/></svg> Dashboard</a>
           </div>
-        </article>
-        <article class="project deploy">
-          <div class="project-head">
-            <img src="assets/deploy.svg" width="88" height="88" alt="">
-            <span class="category">Release automation</span>
-          </div>
-          <h3>CloudDeploy</h3>
-          <p>A FastAPI dashboard tracks application releases as GitHub Actions deploys Docker containers to Kubernetes on Amazon EKS.</p>
-          <ul class="tags"><li>Docker</li><li>GitHub Actions</li><li>Amazon EKS</li></ul>
-          <div class="links"><span><svg aria-hidden="true"><use href="#lock"/></svg>Private repository</span></div>
         </article>
       </div>
     </section>

@@ -6,6 +6,7 @@ if (typeof preview.showModal === "function") {
   const original = document.querySelector("#original");
   const descriptions = {
     CloudScale: "Sample request volume, service health and latency in the CloudScale dashboard.",
+    CloudDeploy: "CloudDeploy release history, API traffic and service health during a local load test.",
     CloudPulse: "CloudPulse demo comparing costs, resource health and possible savings on AWS and Azure."
   };
 
